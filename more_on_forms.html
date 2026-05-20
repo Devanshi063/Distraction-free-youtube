@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Fitness Form </title>
+</head>
+
+<body>
+    <form action="/process.php">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="type your name here pls">
+        <br><br>
+        <label for="phone"> Phone </label>
+        <input type="tel" id="phone" name="phone" placeholder="your phn no.">
+        <br><br>
+        <label for="pass">Password</label>
+        <input type="password" id="pass" name="password" placeholder="type your password here pls">
+        <br><br>
+        <label for="cpass"> Confirm Password </label>
+        <input type="password" id="cpass" name="confirm_password" placeholder="confirm your password here pls">
+        <br><br>
+        <p> Choose your Gender </p>
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="gender">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="gender">Female</label>
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="gender">other</label>
+        <br><br>
+        <p>Choose your hobby </p>
+
+        <input type="checkbox" id="playing" name="playing" value="playing">
+        <label for="playing">Playing</label>
+        <input type="checkbox" id="singing" name="singing" value="singing">
+        <label for="singing">Singing</label>
+        <input type="checkbox" id="dancing" name="dancing" value="dancing">
+        <label for="dancing">Dancing</label>
+        <br><br>
+
+        <label for ="city"> Choose a city: </label>
+        <select id="city" name="city">
+            <option value="delhi"> Delhi</option>
+            <option value="mumbai"> Mumbai</option>
+            <option value="bangalore">Bangalore</option>
+        </select> <br><br>
+<label for="message"> Your Message: </label> <br>
+        <textarea name="description" rows="7" cols="144" id="description"></textarea>
+<br><br>
+        <input type="submit" value="submit">
+    </form>
+</body>
+
+</html>
